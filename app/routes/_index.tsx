@@ -5,20 +5,20 @@ import { LilyBackground } from "@/components/LilyBackground";
 export function meta() { return [{ title: "Para Areli, con amor" }, { name: "description", content: "Una pequeña carta para celebrar tu día." }]; }
 
 const photos = [
-  { src: "/media/pareja-1.webp", caption: "Mi lugar favorito siempre será contigo." },
-  { src: "/media/pareja-2.webp", caption: "Los instantes que valen una vida entera." },
-  { src: "/media/pareja-3.webp", caption: "Y todos los recuerdos que nos faltan." },
-  { src: "/media/pareja-4.webp", caption: "Cada día contigo guarda algo especial." },
-  { src: "/media/pareja-5.webp", caption: "Nueve años de historias compartidas." },
-  { src: "/media/pareja-6.webp", caption: "Siempre elijo seguir a tu lado." },
+  { src: "/pareja-1.webp", caption: "Mi lugar favorito siempre será contigo." },
+  { src: "/pareja-2.webp", caption: "Los instantes que valen una vida entera." },
+  { src: "/pareja-3.webp", caption: "Y todos los recuerdos que nos faltan." },
+  { src: "/pareja-4.webp", caption: "Cada día contigo guarda algo especial." },
+  { src: "/pareja-5.webp", caption: "Nueve años de historias compartidas." },
+  { src: "/pareja-6.webp", caption: "Siempre elijo seguir a tu lado." },
 ];
 
 const songs = [
-  "/media/¿Hasta Dónde Te Quiero.mp3",
-  "/media/La petite fille de la mer (Remastered).mp3",
-  "/media/Mac DeMarco My Kind Of Woman.mp3",
-  "/media/The Killers - A White Demon Love Song.mp3",
-  "/media/Turning Page.mp3",
+  "/¿Hasta Dónde Te Quiero.mp3",
+  "/La petite fille de la mer (Remastered).mp3",
+  "/Mac DeMarco My Kind Of Woman.mp3",
+  "/The Killers - A White Demon Love Song.mp3",
+  "/Turning Page.mp3",
 ];
 
 function Photo({ src, alt, className = "" }: { src: string; alt: string; className?: string }) {
@@ -123,7 +123,7 @@ export default function HomeRoute() {
         </div>
       </section>
       <section className="note-section section-pad reveal"><div className="section-heading"><span>02 / UNAS PALABRAS PARA TI</span><span>✳</span></div><div className="note-card"><span className="note-star">✳</span><span className="eyebrow">DIRECTO DESDE MI CORAZÓN</span><h2>Mi pequeña <em>Areli,</em></h2><p>Un día como hoy, pero hace 21 años, una personita decidió hacer este día uno muy especial para todos nosotros. Esa personita eres tú, que con tu carisma, tu cariño y tu actitud siempre nos sacas una sonrisa, incluso en los momentos más difíciles.</p><p>Pareciera que fue hace 2 o 3 años que te conocí, pero no es así: llevamos 9 años conociéndonos. 9 años en los que siempre he estado enamorado de la misma persona: <strong className="note-highlight">TÚ</strong>. 9 años en los que el tiempo nos ha juntado y separado por distintas circunstancias, pero, aun así, nosotros siempre hemos decidido seguir juntos.</p><p>Espero que nunca dejes de ser quién <strong className="note-highlight">ERES</strong>, nunca olvides quién <strong className="note-highlight">ERES</strong> y lo importante que <strong className="note-highlight">ERES</strong> para todos nosotros. Te amaré todos los días de <strong className="note-highlight">MI VIDA ENTERA</strong>.</p><div className="signature">Con cariño,<span>"Tu rata"</span></div></div></section>
-      <section className="dog-section section-pad reveal"><div className="section-heading"><span>03 / UNA SORPRESA MÁS</span><span>✳</span></div><h2>Alguien más quiere<br /><em>celebrarte.</em></h2><div className="dog-card"><Photo src="/media/perrito-cumple.webp" alt="La mascota de Areli" /><div><span>UN MENSAJITO ESPECIAL</span><p>¡Feliz cumpleaños, Masmi!</p><small>De parte de tu fan más peludito. ♡</small></div></div></section>
+      <section className="dog-section section-pad reveal"><div className="section-heading"><span>03 / UNA SORPRESA MÁS</span><span>✳</span></div><h2>Alguien más quiere<br /><em>celebrarte.</em></h2><div className="dog-card"><Photo src="/perrito-cumple.webp" alt="La mascota de Areli" /><div><span>UN MENSAJITO ESPECIAL</span><p>¡Feliz cumpleaños, Masmi!</p><small>De parte de tu fan más peludito. ♡</small></div></div></section>
       <footer className="letter-footer reveal"><span className="footer-star">✳</span><p>Que este sea solo el comienzo<br />de un año <em>maravilloso.</em></p><span className="footer-love">HECHO CON MUCHO AMOR, PARA TI</span><button onClick={closeLetter}>VOLVER A CERRAR <span>↗</span></button><div className="footer-bottom">PARA ARELI <span>♡</span> SIEMPRE</div></footer>
     </main>}
   </div>;
